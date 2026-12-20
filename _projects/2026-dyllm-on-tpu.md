@@ -8,7 +8,7 @@ excerpt: "Running and optimizing DyLLM on Google TPU hardware."
 
 The original code is available [here](https://github.com/younjoo0614/DyLLM_tpu.git).
 
-DyLLM is a training-free inference framework for diffusion language models. The key observation is that, during iterative denoising, not every token changes significantly at every step. DyLLM exploits this by selecting salient tokens after attention, recomputing expensive FFN operations mainly for those tokens, and reusing cached activations for the rest. More details are explained in our paper: [DyLLM](https://arxiv.org/abs/2603.08026).
+DyLLM is a training-free inference framework for diffusion language models. The key observation is that, during iterative denoising, not every token changes significantly at every step. DyLLM exploits this by selecting salient tokens after attention, recomputing expensive FFN operations mainly for those tokens, and reusing cached activations for the rest. More details are explained in our paper: [DyLLM](https://proceedings.mlr.press/v306/lee26i.html).
 
 The original DyLLM implementation is GPU-oriented: sparse attention and cache kernels can be accelerated with custom CUDA kernels. Porting this idea to TPU requires a different style of optimization. TPU execution through PyTorch/XLA is compiler-driven, so the goal is not only to port the functionality of DyLLM, but also to express DyLLM’s dynamic sparse computation in a way that is friendly to XLA compilation and distributed execution.
 

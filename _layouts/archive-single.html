@@ -57,9 +57,11 @@
 
 				{{ content }}
 
-				{% if page.paperurl %}
+				{% if page.paperurl or page.codeurl or page.arxivurl %}
 				<ul class="actions">
-					<li><a href="{{ page.paperurl }}" class="button special" target="_blank" rel="noopener">Download paper</a></li>
+					{% if page.paperurl %}<li><a href="{{ page.paperurl }}" class="button special" target="_blank" rel="noopener">Paper</a></li>{% endif %}
+					{% if page.codeurl %}<li><a href="{{ page.codeurl }}" class="button" target="_blank" rel="noopener">Code</a></li>{% endif %}
+					{% if page.arxivurl %}<li><a href="{{ page.arxivurl }}" class="button" target="_blank" rel="noopener">arXiv</a></li>{% endif %}
 				</ul>
 				{% endif %}
 			</div>

@@ -1,17 +1,19 @@
 ---
-title: "DyLLM: Efficient Diffusion LLM Inference via Saliency-Based Token Selection and Partial Attention"
+title: "DyLLM: Efficient Diffusion LLM Inference via Saliency-based Token Selection and Partial Attention"
 collection: publications
 permalink: /publication/2026-dyllm
 excerpt: "ICML, 2026"
 date: 2026-07-06
 venue: ICML
-authors: "Younjoo Lee, Seungkyun Dan, Junghoo Lee, Jaiyoung Park,  Jung Ho Ahn"
-paperurl: "https://arxiv.org/abs/2603.08026"
+authors: "Younjoo Lee, Seungkyun Dan, Junghoo Lee, Jaiyoung Park, Jung Ho Ahn"
+paperurl: "https://proceedings.mlr.press/v306/lee26i.html"
+codeurl: "https://github.com/scale-snu/DyLLM"
+arxivurl: "https://arxiv.org/abs/2603.08026"
 ---
 
 # DyLLM
 
-Original code is available [here](https://github.com/younjoo0614/DyLLM.git).
+Original code is available [here](https://github.com/scale-snu/DyLLM).
 
 Diffusion LLMs (dLLMs) are a promising alternative to autoregressive LLMs. Unlike autoregressive decoding, diffusion LLMs inherently support parallel decoding with a controllable parallel degree. 
 However, diffusion LLMs use bidirectional attention, which requires full-token computation at every denoising step. 
@@ -45,4 +47,4 @@ DyLLM accelerates diffusion LLM inference by an order of magnitude without subst
 </p>
 
 
-For more details, please see our [paper](https://arxiv.org/pdf/2603.08026).
+For more details, please see our [paper](https://proceedings.mlr.press/v306/lee26i.html).
